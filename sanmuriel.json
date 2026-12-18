@@ -1,25 +1,25 @@
 {
   "sistema": {
     "nombre": "SIGED SANMURIEL",
-    "actualizado": "2026-12-18T14:01:07"
+    "actualizado": "2026-12-18T14:31:08"
   },
   "meteorologia": {
-    "temperatura_c": 10.61,
-    "humedad_pct": 78.0,
-    "lluvia_mm_h": 0.0,
-    "lluvia_1h_mm": 0.0,
-    "lluvia_hoy_mm": 13.97,
-    "viento_kmh": 2.9,
-    "racha_kmh": 3.54,
+    "temperatura_c": 9.78,
+    "humedad_pct": 89.0,
+    "lluvia_mm_h": 1.78,
+    "lluvia_1h_mm": 0.51,
+    "lluvia_hoy_mm": 14.48,
+    "viento_kmh": 0.32,
+    "racha_kmh": 1.77,
     "direccion_grados": 210.0,
-    "radiacion_w_m2": 111.2,
+    "radiacion_w_m2": 130.2,
     "uvi": 1.0,
-    "presion_hpa": 1009.48
+    "presion_hpa": 1009.14
   },
   "red": {
     "estado": "NORMAL",
-    "tension_v": 229.5,
-    "frecuencia_hz": 49.98,
+    "tension_v": 229.9,
+    "frecuencia_hz": 50.0,
     "calidad": "NORMAL"
   },
   "black_box": {
