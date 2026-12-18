@@ -1,7 +1,7 @@
 {
   "sistema": {
     "nombre": "SIGED SANMURIEL",
-    "actualizado": "2026-12-18T18:31:08"
+    "actualizado": "2026-12-18T19:01:07"
   },
   "meteorologia": {
     "temperatura_c": 8.22,
@@ -11,14 +11,14 @@
     "lluvia_hoy_mm": 0.25,
     "viento_kmh": 0.0,
     "racha_kmh": 0.0,
-    "direccion_grados": 217.0,
+    "direccion_grados": 211.0,
     "radiacion_w_m2": 0.0,
     "uvi": 0.0,
     "presion_hpa": 1009.82
   },
   "red": {
     "estado": "NORMAL",
-    "tension_v": 230.7,
+    "tension_v": 228.8,
     "frecuencia_hz": 50.0,
     "calidad": "NORMAL"
   },
